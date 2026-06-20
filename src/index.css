@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body, #root {
+    height: 100%;
+    background-color: #0d0d0f;
+    color: #e8e8ec;
+    -webkit-font-smoothing: antialiased;
+    font-size: 14px;
+    line-height: 1.45;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  input[type="number"]::-webkit-inner-spin-button,
+  input[type="number"]::-webkit-outer-spin-button {
+    opacity: 0.4;
+  }
+
+  input, select, textarea {
+    font-family: inherit;
+    font-size: 13px;
+    background: #0d0d0f;
+    color: #e8e8ec;
+    border: 1px solid #34343f;
+    border-radius: 7px;
+    padding: 8px 10px;
+    width: 100%;
+    outline: none;
+    transition: border-color 0.12s;
+  }
+
+  input:focus, select:focus, textarea:focus {
+    border-color: #00d4aa;
+  }
+
+  input[type="color"] {
+    padding: 2px 4px;
+    height: 36px;
+    cursor: pointer;
+  }
+
+  input[type="checkbox"] {
+    width: auto;
+    padding: 0;
+    accent-color: #00d4aa;
+  }
+}
+
+@layer utilities {
+  .num {
+    font-family: ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.02em;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 4px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background: #2a2a35;
+    border-radius: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

@@ -1,0 +1,7 @@
+node_modules
+dist
+dist-personal
+dist-template
+.env
+.env.local
+*.local
