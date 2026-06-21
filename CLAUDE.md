@@ -128,16 +128,9 @@ const { setSettings, addTransaction, addLoanPayment, ... } = useStore()
 
 Key actions: `setSettings`, `setIncome`, `setRent`, `setLoanStatus`, `setLoanField`, `addTransaction`, `updateTransaction`, `deleteTransaction`, `batchUpdateTransactions`, `addConfirmedIncome`, `addPendingIncome`, `depositPending`, `addLoanPayment`, `setInvestment`, `addInvestment`, `addPortfolioSnap`, `addPlannedExpense`, `addWishlistItem`, `learnMerchant`, `addCategory`, `updateCategory`, `deleteCategory`, `importData`, `reset`.
 
-## Personal defaults (personal.ts)
+## Personal defaults
 
-```
-checking: 3180, emergencyTarget: 1500
-income: hourlyRate=24, hoursPerWeek=40, biweekly, lastPaycheckDate=2026-08-15, startDate=2026-06-06
-rent: current=743, newAmt=920, newStart=2026-08-18, currentEnds=2026-07-31, utilities=91.50
-loans.sub: balance=3500, originalPrincipal=3500, rate=5.5, inschool
-loans.unsub: principal=2000, originalPrincipal=2240.61, outstandingInterest=240.61, interestAsOf=2026-06-02, rate=5.5, inschool
-investments: AG(10sh/$185.40), PAAS(17sh/$926.54), PSLV(92.5681sh/$2563)
-```
+See `src/defaults/personal.ts` — that file is the single source of truth. Do not duplicate values here.
 
 ## External APIs (client-side only, keys in localStorage)
 
