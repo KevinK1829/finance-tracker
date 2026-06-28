@@ -4,6 +4,7 @@ React + Vite + TypeScript personal finance app. No backend, no auth — all stat
 
 ## Two-build system
 
+
 | Variant | Script | Output | localStorage key |
 |---|---|---|---|
 | `personal` | `npm run build:personal` | `dist-personal/` | `finance-tracker-personal` |
