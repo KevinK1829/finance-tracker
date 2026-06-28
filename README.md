@@ -16,6 +16,7 @@ To run locally in personal mode:
 VITE_BUILD_VARIANT=personal npm run dev
 ```
 
+
 ## Dev setup
 
 ```sh
