@@ -2,6 +2,7 @@
 
 React + Vite + TypeScript personal finance app. No backend, no auth — all state lives in `localStorage`.
 
+
 ## Two-build system
 
 | Variant | Script | Output | localStorage key |
